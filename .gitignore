@@ -32,3 +32,7 @@ build/
 
 # User config/preferences (repo template only; installed copies live in ~/.config/digg/ovs/)
 config/config.yaml
+
+# Personal agent settings
+CLAUDE.local.md
+.claude/settings.local.json
